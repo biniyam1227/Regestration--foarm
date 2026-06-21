@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body style="background-color:#f2f2f2; font-family:Arial, sans-serif;">
+
+    <div style="width:400px; margin:50px auto; background-color:white; padding:20px; border-radius:10px; box-shadow:0 0 10px gray;">
+
+        <h2 style="text-align:center; color:darkblue;">
+            Student Registration Form
+        </h2>
+
+        <form>
+
+            <label><b>Full Name</b></label><br>
+            <input
+                type="text"
+                placeholder="Enter your full name"
+                style="width:100%; padding:10px; margin-top:5px; margin-bottom:15px; border:1px solid #ccc; border-radius:5px;"
+            >
+
+            <label><b>Email Address</b></label><br>
+            <input
+                type="email"
+                placeholder="Enter your email"
+                style="width:100%; padding:10px; margin-top:5px; margin-bottom:15px; border:1px solid #ccc; border-radius:5px;"
+            >
+
+            <label><b>Password</b></label><br>
+            <input
+                type="password"
+                placeholder="Create a password"
+                style="width:100%; padding:10px; margin-top:5px; margin-bottom:15px; border:1px solid #ccc; border-radius:5px;"
+            >
+
+            <label><b>Gender</b></label><br><br>
+
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+
+            <br><br>
+
+            <label><b>Department</b></label><br>
+            <select
+                style="width:100%; padding:10px; margin-top:5px; margin-bottom:20px; border:1px solid #ccc; border-radius:5px;"
+            >
+                <option>Computer Science</option>
+                <option>Software Engineering</option>
+                <option>Information Technology</option>
+                <option>Electrical Engineering</option>
+            </select>
+
+            <button
+                type="submit"
+                style="width:100%; background-color:#007BFF; color:white; padding:12px; border:none; border-radius:5px; font-size:16px; cursor:pointer;"
+            >
+                Register
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
